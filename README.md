@@ -1,36 +1,36 @@
-# TanStack Start - Basic Example
+# Task Manager
 
-This is the basic TanStack Start example, demonstrating the fundamentals of building applications with TanStack Router and TanStack Start.
+A simple task management application built with Next.js.
 
-- [TanStack Router Docs](https://tanstack.com/router)
+## Features
 
-It's deployed automagically with Netlify!
-
-- [Netlify](https://netlify.com/)
-
-## Start a new project based on this example
-
-To start a new project based on this example, run:
-
-```sh
-npx gitpick TanStack/router/tree/main/examples/react/start-basic start-basic
-```
+- Create, edit, and delete tasks
+- Mark tasks as complete/incomplete
+- Set task priority (low, medium, high)
+- Add due dates to tasks
+- Overdue task highlighting
+- Persistent storage using localStorage
+- Responsive design with Tailwind CSS
 
 ## Getting Started
 
 From your terminal:
 
 ```sh
-pnpm install
-pnpm dev
+npm install
+npm run dev
 ```
 
-This starts your app in development mode, rebuilding assets on file changes.
+This starts your app in development mode at [http://localhost:3000](http://localhost:3000).
 
 ## Build
 
 To build the app for production:
 
 ```sh
-pnpm build
+npm run build
 ```
+
+## Deployment
+
+This app is configured for deployment on Netlify.
